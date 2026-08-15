@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Первые дни в Польше: что меня удивило — Жизнь в Польше</title>
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          },
+          colors: {
+            cream: '#faf7f2',
+            warm: '#f5f0e8',
+            accent: '#c45c26',
+            dark: '#1a1a1a',
+            muted: '#6b6560',
+          }
+        }
+      }
+    }
+  </script>
+  <style>body { background-color: #faf7f2; }</style>
+</head>
+<body class="font-sans text-dark antialiased">
+
+  <!-- Navigation -->
+  <nav class="sticky top-0 z-50 bg-cream/90 backdrop-blur-md border-b border-stone-200/60">
+    <div class="max-w-5xl mx-auto px-5 py-4 flex items-center justify-between">
+      <a href="index.html" class="font-serif text-xl md:text-2xl font-semibold tracking-tight text-dark">
+        Жизнь в Польше
+      </a>
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium text-muted">
+        <a href="index.html" class="hover:text-accent transition">Главная</a>
+        <a href="blog.html" class="hover:text-accent transition">Блог</a>
+        <a href="about.html" class="hover:text-accent transition">Обо мне</a>
+        <a href="gallery.html" class="hover:text-accent transition">Галерея</a>
+        <a href="contact.html" class="hover:text-accent transition">Контакты</a>
+      </div>
+      <button id="menuBtn" class="md:hidden p-2 text-dark">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden border-t border-stone-200 bg-cream">
+      <div class="px-5 py-4 flex flex-col gap-3 text-sm font-medium">
+        <a href="index.html" class="py-2 text-muted">Главная</a>
+        <a href="blog.html" class="py-2 text-muted">Блог</a>
+        <a href="about.html" class="py-2 text-muted">Обо мне</a>
+        <a href="gallery.html" class="py-2 text-muted">Галерея</a>
+        <a href="contact.html" class="py-2 text-muted">Контакты</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Article -->
+  <article class="max-w-3xl mx-auto px-5 py-16 md:py-20">
+    <div class="mb-8">
+      <a href="blog.html" class="text-sm text-muted hover:text-accent transition">← Назад к блогу</a>
+    </div>
+
+    <div class="flex items-center gap-3 text-sm mb-6">
+      <span class="font-medium text-accent">Переезд</span>
+      <span class="text-stone-300">•</span>
+      <time class="text-stone-400">12 августа 2026</time>
+    </div>
+
+    <h1 class="font-serif text-4xl md:text-5xl font-semibold text-dark leading-tight mb-8">
+      Первые дни в Польше: что меня удивило
+    </h1>
+
+    <div class="prose prose-lg max-w-none text-muted leading-relaxed space-y-6">
+      <p class="text-xl text-dark/80 font-medium">
+        Первые дни в новой стране всегда особенные. Всё кажется одновременно знакомым и совершенно чужим.
+      </p>
+
+      <p>
+        Я прилетел(а) в [город] поздним вечером. Аэропорт, таблички на польском, 
+        люди вокруг говорят на языке, который я пока почти не понимал(а). 
+        Несмотря на то, что я готовился(ась), реальность всё равно немного сбивает с толку.
+      </p>
+
+      <h2 class="font-serif text-2xl font-semibold text-dark mt-10 mb-4">Что удивило в первую очередь</h2>
+      
+      <p>
+        <strong class="text-dark">1. Порядок и чистота.</strong> 
+        Даже в больших городах улицы выглядят ухоженными. Мусорные баки, велодорожки, 
+        аккуратные остановки — всё это сразу бросается в глаза.
+      </p>
+
+      <p>
+        <strong class="text-dark">2. Спокойный ритм.</strong> 
+        В отличие от некоторых других стран, здесь меньше суеты. Люди не бегут, 
+        а идут. Даже в центре города есть ощущение размеренности.
+      </p>
+
+      <p>
+        <strong class="text-dark">3. Язык.</strong> 
+        Польский звучит совсем иначе, чем я ожидал(а). Много шипящих, мягких звуков. 
+        Первые дни уши просто «отваливаются» от попыток уловить знакомые слова.
+      </p>
+
+      <h2 class="font-serif text-2xl font-semibold text-dark mt-10 mb-4">Маленькие бытовые открытия</h2>
+      
+      <p>
+        — В магазинах очень удобно: почти везде есть корзины и тележки с монеткой.<br>
+        — Общественный транспорт ходит по расписанию гораздо лучше, чем я привык(ла).<br>
+        — Кофе здесь пьют много и с удовольствием. Кафе на каждом углу.
+      </p>
+
+      <p>
+        Конечно, были и сложности. Но именно эти первые впечатления остаются самыми яркими.
+      </p>
+
+      <p class="pt-4">
+        В следующих записях расскажу подробнее про поиск жилья, документы и то, 
+        как проходит адаптация в первые месяцы.
+      </p>
+    </div>
+
+    <!-- Share / next -->
+    <div class="mt-14 pt-8 border-t border-stone-200 flex flex-col sm:flex-row justify-between gap-4">
+      <a href="blog.html" class="text-sm font-medium text-muted hover:text-accent transition">← Все записи</a>
+      <a href="#" class="text-sm font-medium text-dark hover:text-accent transition">Следующая запись →</a>
+    </div>
+  </article>
+
+  <!-- Footer -->
+  <footer class="border-t border-stone-200">
+    <div class="max-w-5xl mx-auto px-5 py-12">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+        <div>
+          <p class="font-serif text-lg font-semibold text-dark mb-1">Жизнь в Польше — моя история</p>
+          <p class="text-sm text-muted">Личный блог о жизни в Польше</p>
+        </div>
+        <div class="flex gap-6 text-sm text-muted">
+          <a href="blog.html" class="hover:text-accent transition">Блог</a>
+          <a href="about.html" class="hover:text-accent transition">Обо мне</a>
+          <a href="contact.html" class="hover:text-accent transition">Контакты</a>
+        </div>
+      </div>
+      <div class="mt-10 pt-6 border-t border-stone-200 text-center text-xs text-stone-400">
+        © 2026 Жизнь в Польше. Все права защищены.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>

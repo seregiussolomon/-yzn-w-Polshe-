@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Жизнь в Польше — моя история</title>
+  <meta name="description" content="Личный блог о жизни в Польше. Истории переезда, быта, людей, городов и повседневных открытий.">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          },
+          colors: {
+            cream: '#faf7f2',
+            warm: '#f5f0e8',
+            accent: '#c45c26',
+            dark: '#1a1a1a',
+            muted: '#6b6560',
+          }
+        }
+      }
+    }
+  </script>
+  
+  <style>
+    body {
+      background-color: #faf7f2;
+    }
+    .hero-gradient {
+      background: linear-gradient(135deg, #faf7f2 0%, #f0e9df 100%);
+    }
+    .card-hover {
+      transition: all 0.3s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 40px -12px rgba(0,0,0,0.12);
+    }
+  </style>
+</head>
+<body class="font-sans text-dark antialiased">
+
+  <!-- Navigation -->
+  <nav class="sticky top-0 z-50 bg-cream/90 backdrop-blur-md border-b border-stone-200/60">
+    <div class="max-w-5xl mx-auto px-5 py-4 flex items-center justify-between">
+      <a href="index.html" class="font-serif text-xl md:text-2xl font-semibold tracking-tight text-dark">
+        Жизнь в Польше
+      </a>
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium text-muted">
+        <a href="index.html" class="text-dark hover:text-accent transition">Главная</a>
+        <a href="blog.html" class="hover:text-accent transition">Блог</a>
+        <a href="about.html" class="hover:text-accent transition">Обо мне</a>
+        <a href="gallery.html" class="hover:text-accent transition">Галерея</a>
+        <a href="contact.html" class="hover:text-accent transition">Контакты</a>
+      </div>
+      <!-- Mobile menu button -->
+      <button id="menuBtn" class="md:hidden p-2 text-dark">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-stone-200 bg-cream">
+      <div class="px-5 py-4 flex flex-col gap-3 text-sm font-medium">
+        <a href="index.html" class="py-2 text-dark">Главная</a>
+        <a href="blog.html" class="py-2 text-muted">Блог</a>
+        <a href="about.html" class="py-2 text-muted">Обо мне</a>
+        <a href="gallery.html" class="py-2 text-muted">Галерея</a>
+        <a href="contact.html" class="py-2 text-muted">Контакты</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero-gradient">
+    <div class="max-w-5xl mx-auto px-5 py-20 md:py-28">
+      <p class="text-sm font-medium tracking-widest uppercase text-accent mb-4">Личный блог</p>
+      <h1 class="font-serif text-4xl md:text-6xl font-semibold leading-tight text-dark max-w-3xl mb-6">
+        Жизнь в Польше —<br>моя история
+      </h1>
+      <p class="text-lg md:text-xl text-muted max-w-2xl leading-relaxed mb-10">
+        Истории переезда, повседневной жизни, людей, городов и маленьких открытий. 
+        Честно, без прикрас и с любовью к этой стране.
+      </p>
+      <div class="flex flex-wrap gap-4">
+        <a href="blog.html" class="inline-flex items-center px-6 py-3 bg-dark text-cream rounded-full text-sm font-medium hover:bg-accent transition">
+          Читать блог
+        </a>
+        <a href="about.html" class="inline-flex items-center px-6 py-3 border border-stone-300 text-dark rounded-full text-sm font-medium hover:border-accent hover:text-accent transition">
+          Обо мне
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Recent posts -->
+  <section class="max-w-5xl mx-auto px-5 py-16 md:py-24">
+    <div class="flex items-end justify-between mb-10">
+      <h2 class="font-serif text-3xl md:text-4xl font-semibold text-dark">Последние записи</h2>
+      <a href="blog.html" class="text-sm font-medium text-accent hover:underline hidden sm:block">Все записи →</a>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+      <!-- Post 1 -->
+      <article class="card-hover bg-white rounded-2xl overflow-hidden border border-stone-100">
+        <div class="h-48 bg-gradient-to-br from-amber-100 to-orange-50 flex items-center justify-center">
+          <span class="text-5xl">🏙️</span>
+        </div>
+        <div class="p-6">
+          <p class="text-xs font-medium text-accent mb-2">Переезд</p>
+          <h3 class="font-serif text-xl font-semibold text-dark mb-3 leading-snug">
+            <a href="post-1.html" class="hover:text-accent transition">Первые дни в Польше: что меня удивило</a>
+          </h3>
+          <p class="text-muted text-sm leading-relaxed mb-4">
+            От аэропорта до первой квартиры. Ожидания, реальность и маленькие культурные шоки.
+          </p>
+          <time class="text-xs text-stone-400">12 августа 2026</time>
+        </div>
+      </article>
+
+      <!-- Post 2 -->
+      <article class="card-hover bg-white rounded-2xl overflow-hidden border border-stone-100">
+        <div class="h-48 bg-gradient-to-br from-emerald-50 to-teal-50 flex items-center justify-center">
+          <span class="text-5xl">🛒</span>
+        </div>
+        <div class="p-6">
+          <p class="text-xs font-medium text-accent mb-2">Быт</p>
+          <h3 class="font-serif text-xl font-semibold text-dark mb-3 leading-snug">
+            <a href="#" class="hover:text-accent transition">Как устроен польский супермаркет</a>
+          </h3>
+          <p class="text-muted text-sm leading-relaxed mb-4">
+            Biedronka, Lidl, Żabka и всё, что нужно знать о покупках в Польше.
+          </p>
+          <time class="text-xs text-stone-400">5 августа 2026</time>
+        </div>
+      </article>
+
+      <!-- Post 3 -->
+      <article class="card-hover bg-white rounded-2xl overflow-hidden border border-stone-100">
+        <div class="h-48 bg-gradient-to-br from-sky-50 to-indigo-50 flex items-center justify-center">
+          <span class="text-5xl">💬</span>
+        </div>
+        <div class="p-6">
+          <p class="text-xs font-medium text-accent mb-2">Люди</p>
+          <h3 class="font-serif text-xl font-semibold text-dark mb-3 leading-snug">
+            <a href="#" class="hover:text-accent transition">Поляки глазами приезжего</a>
+          </h3>
+          <p class="text-muted text-sm leading-relaxed mb-4">
+            Честные наблюдения о характере, общении и том, что помогает сблизиться.
+          </p>
+          <time class="text-xs text-stone-400">28 июля 2026</time>
+        </div>
+      </article>
+    </div>
+
+    <div class="mt-10 text-center sm:hidden">
+      <a href="blog.html" class="text-sm font-medium text-accent hover:underline">Все записи →</a>
+    </div>
+  </section>
+
+  <!-- About teaser -->
+  <section class="bg-warm border-y border-stone-200/60">
+    <div class="max-w-5xl mx-auto px-5 py-16 md:py-20 flex flex-col md:flex-row items-center gap-10 md:gap-16">
+      <div class="w-full md:w-2/5">
+        <div class="aspect-square rounded-2xl bg-gradient-to-br from-stone-200 to-stone-100 flex items-center justify-center">
+          <span class="text-7xl">👋</span>
+        </div>
+      </div>
+      <div class="w-full md:w-3/5">
+        <p class="text-sm font-medium tracking-widest uppercase text-accent mb-3">Обо мне</p>
+        <h2 class="font-serif text-3xl md:text-4xl font-semibold text-dark mb-5">Привет, я здесь</h2>
+        <p class="text-muted leading-relaxed mb-6">
+          Это место, где я делюсь своей историей жизни в Польше — от первых шагов 
+          до повседневных открытий. Без прикрас, с честностью и теплотой.
+        </p>
+        <a href="about.html" class="inline-flex items-center text-sm font-medium text-dark hover:text-accent transition">
+          Узнать больше →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-stone-200">
+    <div class="max-w-5xl mx-auto px-5 py-12">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+        <div>
+          <p class="font-serif text-lg font-semibold text-dark mb-1">Жизнь в Польше — моя история</p>
+          <p class="text-sm text-muted">Личный блог о жизни в Польше</p>
+        </div>
+        <div class="flex gap-6 text-sm text-muted">
+          <a href="blog.html" class="hover:text-accent transition">Блог</a>
+          <a href="about.html" class="hover:text-accent transition">Обо мне</a>
+          <a href="contact.html" class="hover:text-accent transition">Контакты</a>
+        </div>
+      </div>
+      <div class="mt-10 pt-6 border-t border-stone-200 text-center text-xs text-stone-400">
+        © 2026 Жизнь в Польше. Все права защищены.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Обо мне — Жизнь в Польше</title>
+  <meta name="description" content="Кто я и как оказался в Польше. Моя история переезда и жизни здесь.">
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          },
+          colors: {
+            cream: '#faf7f2',
+            warm: '#f5f0e8',
+            accent: '#c45c26',
+            dark: '#1a1a1a',
+            muted: '#6b6560',
+          }
+        }
+      }
+    }
+  </script>
+  <style>body { background-color: #faf7f2; }</style>
+</head>
+<body class="font-sans text-dark antialiased">
+
+  <!-- Navigation -->
+  <nav class="sticky top-0 z-50 bg-cream/90 backdrop-blur-md border-b border-stone-200/60">
+    <div class="max-w-5xl mx-auto px-5 py-4 flex items-center justify-between">
+      <a href="index.html" class="font-serif text-xl md:text-2xl font-semibold tracking-tight text-dark">
+        Жизнь в Польше
+      </a>
+      <div class="hidden md:flex items-center gap-8 text-sm font-medium text-muted">
+        <a href="index.html" class="hover:text-accent transition">Главная</a>
+        <a href="blog.html" class="hover:text-accent transition">Блог</a>
+        <a href="about.html" class="text-dark hover:text-accent transition">Обо мне</a>
+        <a href="gallery.html" class="hover:text-accent transition">Галерея</a>
+        <a href="contact.html" class="hover:text-accent transition">Контакты</a>
+      </div>
+      <button id="menuBtn" class="md:hidden p-2 text-dark">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+    <div id="mobileMenu" class="hidden md:hidden border-t border-stone-200 bg-cream">
+      <div class="px-5 py-4 flex flex-col gap-3 text-sm font-medium">
+        <a href="index.html" class="py-2 text-muted">Главная</a>
+        <a href="blog.html" class="py-2 text-muted">Блог</a>
+        <a href="about.html" class="py-2 text-dark">Обо мне</a>
+        <a href="gallery.html" class="py-2 text-muted">Галерея</a>
+        <a href="contact.html" class="py-2 text-muted">Контакты</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Content -->
+  <main class="max-w-3xl mx-auto px-5 py-16 md:py-24">
+    <p class="text-sm font-medium tracking-widest uppercase text-accent mb-4">Обо мне</p>
+    <h1 class="font-serif text-4xl md:text-5xl font-semibold text-dark mb-8 leading-tight">
+      Привет, это моя история
+    </h1>
+
+    <div class="prose prose-lg max-w-none text-muted leading-relaxed space-y-6">
+      <p>
+        Меня зовут <strong class="text-dark">[Твоё имя]</strong>. Я живу в Польше и здесь делюсь своей историей — 
+        честно, без фильтров и с желанием показать, какой на самом деле бывает жизнь после переезда.
+      </p>
+      
+      <p>
+        Этот блог появился потому, что я сам(а) очень искал(а) живые истории людей, 
+        которые переехали в Польшу. Не рекламные ролики и не «всё идеально», а настоящие 
+        будни: радости, сложности, открытия и привыкание.
+      </p>
+
+      <h2 class="font-serif text-2xl font-semibold text-dark mt-12 mb-4">Как я здесь оказался(ась)</h2>
+      <p>
+        [Здесь расскажи коротко: откуда приехал(а), в каком году, почему Польша, 
+        в каком городе живёшь сейчас. Можно добавить 2–4 предложения.]
+      </p>
+
+      <h2 class="font-serif text-2xl font-semibold text-dark mt-12 mb-4">О чём я пишу</h2>
+      <ul class="list-disc pl-5 space-y-2">
+        <li>Переезд и первые месяцы адаптации</li>
+        <li>Быт, документы, работа и жильё</li>
+        <li>Люди и культурные особенности</li>
+        <li>Путешествия по Польше</li>
+        <li>Личные размышления и наблюдения</li>
+      </ul>
+
+      <h2 class="font-serif text-2xl font-semibold text-dark mt-12 mb-4">Немного личного</h2>
+      <p>
+        [Добавь сюда то, что хочешь рассказать о себе: чем занимаешься, 
+        что любишь, какие у тебя интересы. Это сделает блог живым.]
+      </p>
+    </div>
+
+    <div class="mt-14 pt-10 border-t border-stone-200">
+      <a href="contact.html" class="inline-flex items-center px-6 py-3 bg-dark text-cream rounded-full text-sm font-medium hover:bg-accent transition">
+        Связаться со мной
+      </a>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-stone-200 mt-10">
+    <div class="max-w-5xl mx-auto px-5 py-12">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+        <div>
+          <p class="font-serif text-lg font-semibold text-dark mb-1">Жизнь в Польше — моя история</p>
+          <p class="text-sm text-muted">Личный блог о жизни в Польше</p>
+        </div>
+        <div class="flex gap-6 text-sm text-muted">
+          <a href="blog.html" class="hover:text-accent transition">Блог</a>
+          <a href="about.html" class="hover:text-accent transition">Обо мне</a>
+          <a href="contact.html" class="hover:text-accent transition">Контакты</a>
+        </div>
+      </div>
+      <div class="mt-10 pt-6 border-t border-stone-200 text-center text-xs text-stone-400">
+        © 2026 Жизнь в Польше. Все права защищены.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menuBtn').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
